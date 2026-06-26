@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "edunova",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["-m", "http.server", "4377"],
+      "port": 4377
+    }
+  ]
+}

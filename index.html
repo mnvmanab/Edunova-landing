@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="EduNova — affordable, structured, mentor-led learning with rewards. Learn today, give back tomorrow." />
+  <title>EduNova — The Future of Learning</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css?v=23" />
+</head>
+<body>
+  <!-- Scroll progress bar -->
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+
+  <!-- Navigation -->
+  <header class="nav" id="nav">
+    <a class="nav__brand" href="#hero" aria-label="EduNova home">
+      <span class="nav__mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 8l10 5 10-5-10-5Z"/><path d="M2 8v6"/><path d="M6 10.5V16c0 1.1 2.7 3 6 3s6-1.9 6-3v-5.5"/></svg>
+      </span>
+      <span class="nav__name">EduNova</span>
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#features">Features</a>
+      <a href="#experience">Learning</a>
+      <a href="#why">Why EduNova</a>
+      <a href="#stats">Impact</a>
+      <a href="#download">Pricing</a>
+    </nav>
+    <a href="#download" class="btn btn--primary nav__cta">Start Free</a>
+    <button class="nav__burger" id="burger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- Fixed cinematic book stage (the showpiece) -->
+  <div class="book-stage" id="bookStage" aria-hidden="true">
+    <div class="book-glow" id="bookGlow"></div>
+    <div class="book-float">
+      <div class="book" id="book">
+        <!-- right page / inner pages block + 3D edge faces -->
+        <div class="book__pages">
+          <span class="book__edge book__edge--right" aria-hidden="true"></span>
+          <span class="book__edge book__edge--bottom" aria-hidden="true"></span>
+          <span class="book__edge book__edge--top" aria-hidden="true"></span>
+          <span class="book__edge book__edge--spine" aria-hidden="true"></span>
+          <div class="page page--right" id="pageRight">
+            <span class="page__eyebrow">What you get</span>
+            <ul class="page__list">
+              <li><span class="tick" aria-hidden="true"></span> Chapter-wise video lectures &amp; notes</li>
+              <li><span class="tick" aria-hidden="true"></span> Curriculum-based learning paths</li>
+              <li><span class="tick" aria-hidden="true"></span> Progress tracking &amp; analytics</li>
+              <li><span class="tick" aria-hidden="true"></span> Earn points for every milestone</li>
+            </ul>
+            <a href="#features" class="btn btn--amber page__cta">Explore features</a>
+          </div>
+        </div>
+        <!-- back cover -->
+        <div class="book__cover book__cover--back"></div>
+        <!-- front cover (opens) -->
+        <div class="book__cover book__cover--front" id="frontCover">
+          <div class="cover-face">
+            <div class="cover-arc">
+              <span>LEARN TODAY &middot; GIVE BACK TOMORROW</span>
+            </div>
+            <div class="cover-emblem" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="46" height="46" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 8l10 5 10-5-10-5Z"/><path d="M6 10.5V16c0 1.1 2.7 3 6 3s6-1.9 6-3v-5.5"/><path d="M22 8v5"/></svg>
+            </div>
+            <div class="cover-title">EDUNOVA</div>
+            <div class="cover-estd">EST&nbsp; •&nbsp; 2026</div>
+          </div>
+          <div class="page page--left" id="pageLeft">
+            <span class="page__eyebrow">Welcome to EduNova</span>
+            <h3 class="page__title">A complete learning system — not just videos.</h3>
+            <p class="page__text">Affordability of online learning, with the structure and mentorship of a great institution. Built for the whole student journey.</p>
+            <div class="page__illus" aria-hidden="true">
+              <svg viewBox="0 0 120 70" width="120" height="70" fill="none"><rect x="6" y="10" width="108" height="50" rx="6" fill="rgba(20,136,224,.12)" stroke="rgba(20,136,224,.5)"/><path d="M20 44l16-14 12 9 14-18 16 15 20-12" stroke="#1488E0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="36" cy="30" r="3" fill="#F4A52A"/><circle cx="62" cy="21" r="3" fill="#F4A52A"/><circle cx="98" cy="24" r="3" fill="#F4A52A"/></svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Reveal caption pinned to the viewport so it tracks the book and never overlaps it -->
+    <div class="reveal-rail" id="revealRail" aria-hidden="true">
+      <span class="eyebrow">Inside EduNova</span>
+      <p class="reveal-rail__text">Structured pathways, real mentorship, and rewards — all in one place.</p>
+    </div>
+  </div>
+
+  <!-- Floating particles -->
+  <div class="particles" id="particles" aria-hidden="true"></div>
+
+  <main>
+    <!-- 1. HERO -->
+    <section class="section hero" id="hero">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <h1 class="hero__title reveal">Learn today,<br/><span class="grad">give back tomorrow.</span></h1>
+          <p class="hero__sub reveal">EduNova blends the affordability of online learning with the structure, mentorship, and accountability of a great institution — so every student can learn with confidence.</p>
+          <div class="hero__actions reveal">
+            <a href="#download" class="btn btn--primary btn--lg">Get started free</a>
+            <a href="#features" class="btn btn--ghost btn--lg">See how it works</a>
+          </div>
+          <div class="hero__trust reveal">
+            <span class="dot"></span> Structured lessons
+            <span class="dot"></span> Personal mentorship
+            <span class="dot"></span> Rewards for learning
+          </div>
+        </div>
+      </div>
+      <div class="scroll-hint" aria-hidden="true"><span>Scroll</span><i></i></div>
+    </section>
+
+    <!-- 2. BOOK TRAVEL -->
+    <section class="section book-sec" id="book-travel">
+      <div class="container center-text">
+        <span class="eyebrow reveal">The journey begins</span>
+        <h2 class="big-line reveal">Open the book<br/>of knowledge.</h2>
+        <p class="lead reveal">Every great education starts with a single page. Keep scrolling and watch it unfold.</p>
+      </div>
+    </section>
+
+    <!-- 3. BOOK REVEAL (the open book + its viewport-pinned side caption are the content) -->
+    <section class="section book-sec book-sec--reveal" id="book-reveal">
+      <h2 class="sr-only">Inside EduNova — structured pathways, real mentorship, and rewards, all in one place.</h2>
+    </section>
+
+    <!-- 4. FEATURES -->
+    <section class="section features" id="features">
+      <div class="container">
+        <header class="sec-head">
+          <span class="eyebrow reveal">Features</span>
+          <h2 class="sec-title reveal">Everything a student needs to learn and grow.</h2>
+          <p class="sec-sub reveal">We focus on the complete student journey — not just content delivery.</p>
+        </header>
+        <div class="grid grid--features">
+          <article class="card reveal">
+            <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7v11"/><path d="M22 7v11"/><path d="M2 7l10-4 10 4-10 4L2 7Z"/><path d="M7 12v4c0 1 2.2 2 5 2s5-1 5-2v-4"/></svg></div>
+            <h3>Structured video lectures &amp; notes</h3>
+            <p>Chapter-wise lessons and clear notes that build knowledge step by step.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-5 3 3 5-7"/></svg></div>
+            <h3>Progress tracking &amp; analytics</h3>
+            <p>Tests, performance reports, and insights that show exactly where you stand.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3 8-8"/><path d="M21 12a9 9 0 1 1-6.2-8.6"/></svg></div>
+            <h3>Accountability systems</h3>
+            <p>Gentle nudges and check-ins that build consistency and discipline.</p>
+          </article>
+          <article class="card reveal card--accent">
+            <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V4h12v5"/><path d="M4 9a4 4 0 0 0 4 4h8a4 4 0 0 0 4-4"/><path d="M12 13v5"/><path d="M8 21h8"/><path d="M10 18h4"/></svg></div>
+            <h3>Reward-based learning</h3>
+            <p>Earn points for staying engaged and performing well — learning that pays you back.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12v9H4v-9"/><path d="M2 7h20v5H2z"/><path d="M12 22V7"/><path d="M12 7S10.5 3 8 3a2.5 2.5 0 0 0 0 5h4Zm0 0s1.5-4 4-4a2.5 2.5 0 0 1 0 5h-4Z"/></svg></div>
+            <h3>Redeem points for resources</h3>
+            <p>Turn earned points into study materials and educational resources.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-6 9 6-9 6-9-6Z"/><path d="M3 10v6"/><path d="M21 10v6"/><path d="M7 13v4c0 1 2.2 2 5 2"/></svg></div>
+            <h3>Affordable subject packages</h3>
+            <p>Pick only the subjects you need, priced for every budget.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m16.2 7.8-2.9 6.4-6.4 2.9 2.9-6.4 6.4-2.9Z"/></svg></div>
+            <h3>Career guidance &amp; mentorship</h3>
+            <p>Explore opportunities beyond conventional paths with mentors who care.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9"/><path d="M16 3.1a4 4 0 0 1 0 7.8"/></svg></div>
+            <h3>Community &amp; social mission</h3>
+            <p>A community-driven mission focused on excellence and personal growth.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. LEARNING EXPERIENCE -->
+    <section class="section experience" id="experience">
+      <div class="container split">
+        <div class="split__copy">
+          <span class="eyebrow reveal">The learning experience</span>
+          <h2 class="sec-title reveal">From your first lesson to lasting confidence.</h2>
+          <p class="sec-sub reveal">A guided path that keeps you consistent, motivated, and always knowing your next step.</p>
+          <ol class="steps">
+            <li class="step reveal"><span class="step__n">1</span><div><h4>Choose your subjects</h4><p>Affordable packages built around your curriculum.</p></div></li>
+            <li class="step reveal"><span class="step__n">2</span><div><h4>Learn chapter by chapter</h4><p>Structured lessons, notes, and tests at your own pace.</p></div></li>
+            <li class="step reveal"><span class="step__n">3</span><div><h4>Track &amp; earn</h4><p>Watch progress grow and earn points for every milestone.</p></div></li>
+            <li class="step reveal"><span class="step__n">4</span><div><h4>Redeem &amp; advance</h4><p>Spend points on resources and get mentorship that shapes your future.</p></div></li>
+          </ol>
+        </div>
+        <div class="split__visual reveal">
+          <div class="reward-card">
+            <div class="reward-card__top">
+              <span class="reward-card__label">Your points</span>
+              <span class="reward-card__pts" id="ptsCounter" data-target="2480">0</span>
+            </div>
+            <div class="reward-card__bar"><i id="ptsBar"></i></div>
+            <div class="reward-card__streak">
+              <span class="flame" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2s4 4 4 8a4 4 0 0 1-8 0c0-1 .5-2 .5-2S6 10 6 14a6 6 0 0 0 12 0c0-5-6-12-6-12Z"/></svg>
+              </span>
+              12-day streak · keep it going
+            </div>
+            <ul class="reward-card__rewards">
+              <li><span class="tick" aria-hidden="true"></span> Premium notes pack <b>500 pts</b></li>
+              <li><span class="tick" aria-hidden="true"></span> 1:1 mentor session <b>1200 pts</b></li>
+              <li><span class="tick" aria-hidden="true"></span> Practice test bundle <b>800 pts</b></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. WHY EDUNOVA (comparison) -->
+    <section class="section why" id="why">
+      <div class="container split">
+        <div class="split__copy">
+          <span class="eyebrow reveal">Why EduNova</span>
+          <h2 class="sec-title reveal">More than content delivery.</h2>
+          <p class="sec-sub reveal">Most platforms hand you a pile of videos and leave the rest to you. We focus on the complete student journey — structure, accountability, and rewards built in.</p>
+          <ul class="why__points">
+            <li class="reveal"><span class="tick" aria-hidden="true"></span> Built around the whole student, not just lessons</li>
+            <li class="reveal"><span class="tick" aria-hidden="true"></span> Affordable, structured, and genuinely motivating</li>
+            <li class="reveal"><span class="tick" aria-hidden="true"></span> A community-driven, socially responsible mission</li>
+          </ul>
+        </div>
+        <div class="split__visual reveal">
+          <div class="compare">
+            <div class="compare__head">
+              <span class="compare__col compare__col--muted">Ordinary platform</span>
+              <span class="compare__col compare__col--brand">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 2 8l10 5 10-5-10-5Z"/><path d="M6 10.5V16c0 1.1 2.7 3 6 3s6-1.9 6-3v-5.5"/></svg>
+                EduNova
+              </span>
+            </div>
+            <div class="compare__row">
+              <span class="compare__cell compare__cell--no"><span class="cross" aria-hidden="true"></span> Just videos</span>
+              <span class="compare__cell compare__cell--yes"><span class="tick" aria-hidden="true"></span> Structured paths</span>
+            </div>
+            <div class="compare__row">
+              <span class="compare__cell compare__cell--no"><span class="cross" aria-hidden="true"></span> No accountability</span>
+              <span class="compare__cell compare__cell--yes"><span class="tick" aria-hidden="true"></span> Streaks &amp; nudges</span>
+            </div>
+            <div class="compare__row">
+              <span class="compare__cell compare__cell--no"><span class="cross" aria-hidden="true"></span> No rewards</span>
+              <span class="compare__cell compare__cell--yes"><span class="tick" aria-hidden="true"></span> Earn &amp; redeem points</span>
+            </div>
+            <div class="compare__row">
+              <span class="compare__cell compare__cell--no"><span class="cross" aria-hidden="true"></span> One-size pricing</span>
+              <span class="compare__cell compare__cell--yes"><span class="tick" aria-hidden="true"></span> Affordable packages</span>
+            </div>
+            <div class="compare__row">
+              <span class="compare__cell compare__cell--no"><span class="cross" aria-hidden="true"></span> Content only</span>
+              <span class="compare__cell compare__cell--yes"><span class="tick" aria-hidden="true"></span> Mentorship &amp; guidance</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. STATISTICS -->
+    <section class="section stats" id="stats">
+      <div class="container">
+        <header class="sec-head center-text">
+          <span class="eyebrow reveal">Our impact</span>
+          <h2 class="sec-title reveal">Built for students who want more from learning.</h2>
+        </header>
+        <div class="grid grid--stats">
+          <div class="stat reveal"><span class="stat__num" data-target="40" data-suffix="%">0</span><span class="stat__label">More affordable than coaching</span></div>
+          <div class="stat reveal"><span class="stat__num" data-target="3" data-suffix="x">0</span><span class="stat__label">Better consistency with rewards</span></div>
+          <div class="stat reveal"><span class="stat__num" data-target="200" data-suffix="+">0</span><span class="stat__label">Chapter-wise lessons &amp; notes</span></div>
+          <div class="stat reveal"><span class="stat__num" data-target="100" data-suffix="%">0</span><span class="stat__label">Focus on the whole student</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. WHAT YOU'LL GAIN -->
+    <section class="section gains" id="gains">
+      <div class="container">
+        <header class="sec-head center-text">
+          <span class="eyebrow reveal">What you'll gain</span>
+          <h2 class="sec-title reveal">Learning that actually sticks.</h2>
+        </header>
+        <div class="grid grid--quotes">
+          <article class="gain reveal">
+            <div class="gain__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg></div>
+            <h3>Stay consistent</h3>
+            <p>Streaks, nudges, and rewards keep you showing up — so studying becomes a habit, not a chore.</p>
+          </article>
+          <article class="gain reveal">
+            <div class="gain__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M14.5 9.2c-.5-.8-1.5-1.2-2.5-1.2-1.4 0-2.5.9-2.5 2s1.1 2 2.5 2 2.5.9 2.5 2-1.1 2-2.5 2c-1 0-2-.4-2.5-1.2"/><path d="M12 6.5v11"/></svg></div>
+            <h3>Spend less</h3>
+            <p>Affordable subject packages and points you redeem for resources ease the cost on your family.</p>
+          </article>
+          <article class="gain reveal">
+            <div class="gain__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m16.2 7.8-2.9 6.4-6.4 2.9 2.9-6.4 6.4-2.9Z"/><circle cx="12" cy="12" r="9"/></svg></div>
+            <h3>Know your next step</h3>
+            <p>Clear pathways and analytics mean you always know exactly what to study next.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. DOWNLOAD / CTA -->
+    <section class="section cta" id="download">
+      <div class="container cta__inner">
+        <span class="eyebrow reveal">Start learning the smarter way</span>
+        <h2 class="cta__title reveal">Affordable. Structured.<br/><span class="grad">Rewarding.</span></h2>
+        <p class="cta__sub reveal">Everything you need to learn with confidence — and give back tomorrow.</p>
+        <div class="cta__actions reveal">
+          <a href="https://apps.apple.com/in/app/edu-nova-edu/id6779919602" target="_blank" rel="noopener" class="btn btn--amber btn--lg">Get started free</a>
+        </div>
+        <div class="store reveal">
+          <a href="https://apps.apple.com/in/app/edu-nova-edu/id6779919602" target="_blank" rel="noopener" class="store__btn" aria-label="Download on the App Store">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M16.5 1.3c.1 1-.3 2-.9 2.7-.7.8-1.7 1.4-2.7 1.3-.1-1 .4-2 .9-2.6.7-.8 1.8-1.4 2.7-1.4ZM19 17.3c-.5 1.1-.7 1.6-1.3 2.6-.9 1.4-2.1 3.1-3.6 3.1-1.4 0-1.7-.9-3.5-.9s-2.2.9-3.5.9c-1.5 0-2.7-1.6-3.5-3-2.4-3.8-2.6-8.3-1.2-10.7 1-1.7 2.6-2.7 4.1-2.7 1.5 0 2.5 1 3.7 1 1.2 0 1.9-1 3.7-1 1.3 0 2.7.7 3.7 2-3.3 1.8-2.7 6.4.9 7.4Z"/></svg>
+            <span><small>Download on the</small>App Store</span>
+          </a>
+          <a href="https://play.google.com/store/apps/details?id=com.edu.nova&hl=en_IN" target="_blank" rel="noopener" class="store__btn" aria-label="Get it on Google Play">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M3.6 2.3 13 12 3.6 21.7c-.4-.2-.6-.6-.6-1.1V3.4c0-.5.2-.9.6-1.1Zm10.8 6.4 2.4 2.4-2.7 2.7-2.4-2.4 2.7-2.7Zm-9.5-6.8 11 6.3-2.4 2.4-8.6-8.7Zm0 19.6 8.6-8.7 2.4 2.4-11 6.3Z"/></svg>
+            <span><small>Get it on</small>Google Play</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. FOOTER -->
+    <footer class="footer" id="footer">
+      <div class="container footer__inner">
+        <div class="footer__brand">
+          <a class="nav__brand" href="#hero">
+            <span class="nav__mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 8l10 5 10-5-10-5Z"/><path d="M6 10.5V16c0 1.1 2.7 3 6 3s6-1.9 6-3v-5.5"/><path d="M22 8v6"/></svg>
+            </span>
+            <span class="nav__name">EduNova</span>
+          </a>
+          <p>Affordable, structured, mentor-led learning for every student.</p>
+          <p class="footer__tag">Learn today, give back tomorrow.</p>
+        </div>
+        <div class="footer__cols">
+          <div><h5>Platform</h5><a href="#features">Features</a><a href="#experience">Learning paths</a><a href="#stats">Impact</a><a href="#download">Pricing</a></div>
+          <div><h5>Company</h5><a href="about.html">About</a><a href="mission.html">Mission</a><a href="careers.html">Careers</a><a href="contact.html">Contact</a></div>
+          <div><h5>Resources</h5><a href="help.html">Help center</a><a href="faculty.html">Faculty</a><a href="parents.html">For parents</a></div>
+          <div><h5>Legal</h5><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="refunds.html">Refunds</a></div>
+        </div>
+      </div>
+      <div class="container footer__bottom">
+        <span>© 2026 EduNova. Learning that grows with you.</span>
+        <span>Made for students, everywhere.</span>
+      </div>
+    </footer>
+  </main>
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="app.js?v=9"></script>
+</body>
+</html>
