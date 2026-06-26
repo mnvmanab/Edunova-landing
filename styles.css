@@ -607,6 +607,8 @@ ul, ol { list-style: none; }
   .section { padding-block: clamp(40px, 11vw, 64px); }
   .hero__actions .btn, .cta__actions .btn { flex: 1 1 auto; }
   .book { --bw: 210px; --bh: 290px; --bd: 32px; }
+  /* hide the in-book CTA on phones — it gets cropped at the page bottom */
+  .page__cta { display: none; }
   .page__title { font-size: .98rem; }
   .cover-title { font-size: 1.4rem; }
   /* 4 columns don't fit a phone — collapse to 2 (was forcing a 24px overflow
