@@ -1,99 +1,90 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Careers at EduNova — help build the future of affordable, mentor-led learning." />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Careers at EduNova — help build the future of affordable, mentor-led learning.">
+  <meta name="theme-color" content="#0753d6">
   <title>Careers — EduNova</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=22" />
+  <link rel="icon" type="image/svg+xml" href="redesign/assets/favicon.svg?v=2">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="redesign/theme.css?v=2">
+  <link rel="stylesheet" href="redesign/landing.css?v=6">
+  <link rel="stylesheet" href="redesign/sections.css?v=3">
+  <link rel="stylesheet" href="redesign/brand.css?v=2">
+  <link rel="stylesheet" href="redesign/careers.css?v=1">
+  <script src="redesign/landing.js?v=5" defer></script>
 </head>
-<body class="subpage">
-  <header class="nav" id="nav">
-    <a class="nav__brand" href="index.html" aria-label="EduNova home">
-      <span class="nav__mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 8l10 5 10-5-10-5Z"/><path d="M6 10.5V16c0 1.1 2.7 3 6 3s6-1.9 6-3v-5.5"/><path d="M22 8v6"/></svg></span>
-      <span class="nav__name">EduNova</span>
-    </a>
-    <nav class="nav__links" aria-label="Primary">
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="mission.html">Mission</a>
-      <a href="careers.html" class="is-active" aria-current="page">Careers</a>
-      <a href="contact.html">Contact</a>
+<body class="en-site en-careers-page">
+  <a class="en-skip" href="#main">Skip to content</a>
+  <header class="en-nav" id="nav" data-nav>
+    <a class="en-brand" href="index.html#home" aria-label="EduNova home"><img class="en-brand__logo" src="redesign/assets/edunova-logo.webp" width="1126" height="319" alt="EduNova"></a>
+    <nav class="en-nav__links" aria-label="Primary navigation">
+      <a href="index.html#features">Features</a>
+      <a href="index.html#experience">Learning</a>
+      <a href="index.html#why">Why EduNova</a>
+      <a href="index.html#stats">Impact</a>
+      <a href="index.html#download">Pricing</a>
     </nav>
-    <a href="contact.html" class="btn btn--primary nav__cta">Get in touch</a>
-    <button class="nav__burger" id="burger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <div class="en-nav__actions">
+      <a class="en-button en-nav__cta" href="index.html#download">Start Free</a>
+      <button class="en-nav__toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="en-menu" data-menu-toggle hidden><span></span><span></span><span></span></button>
+    </div>
+    <div class="en-nav__menu" id="en-menu" hidden>
+      <nav class="en-menu__primary" aria-label="More navigation">
+        <a href="index.html#features">Features <span aria-hidden="true">→</span></a>
+        <a href="index.html#experience">Learning <span aria-hidden="true">→</span></a>
+        <a href="index.html#why">Why EduNova <span aria-hidden="true">→</span></a>
+        <a href="index.html#stats">Our impact <span aria-hidden="true">→</span></a>
+        <a href="index.html#download">Pricing &amp; downloads <span aria-hidden="true">→</span></a>
+      </nav>
+      <nav class="en-menu__secondary" aria-label="Company navigation"><a href="about.html">About us</a><a href="mission.html">Mission</a><a href="careers.html" aria-current="page">Careers</a><a href="contact.html">Contact us</a></nav>
+    </div>
   </header>
 
-  <main class="sp-main">
-    <section class="sp-hero">
-      <div class="container">
-        <span class="eyebrow reveal">Careers</span>
-        <h1 class="reveal">Build the future<br/>of <span class="grad">learning.</span></h1>
-        <p class="reveal">We're a small, mission-driven team making quality education affordable for every student. If that excites you, we'd love to meet.</p>
+  <main id="main" tabindex="-1">
+    <section class="en-careers-hero" aria-labelledby="careers-title">
+      <div class="en-container en-careers-hero__inner">
+        <div class="en-careers-hero__copy">
+          <nav class="en-careers-breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">Careers</span></nav>
+          <p class="en-careers-hero__eyebrow">Careers at EduNova</p>
+          <h1 id="careers-title">Build the future<br>of <span>learning.</span></h1>
+          <p class="en-careers-hero__description">We're a small, mission-driven team making quality education affordable for every student. If that excites you, we'd love to meet.</p>
+          <div class="en-careers-actions"><a class="en-button" href="#open-roles">Explore opportunities <svg aria-hidden="true"><use href="redesign/assets/icons.svg#arrow"></use></svg></a><a class="en-button en-button--ghost" href="mission.html">Our mission</a></div>
+        </div>
+        <div class="en-careers-hero__visual">
+          <div class="en-careers-hero__halo" aria-hidden="true"></div>
+          <img class="en-careers-hero__students en-float" src="redesign/assets/students-together.webp" width="960" height="640" alt="EduNova’s two student mascots, one with a backpack and one holding a tablet." fetchpriority="high">
+          <div class="en-careers-hero__note"><svg class="en-icon" aria-hidden="true"><use href="redesign/assets/icons.svg#community"></use></svg><span>A small team.<br><strong>A shared purpose.</strong></span></div>
+        </div>
+      </div>
+      <svg class="en-careers-hero__wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 27C200 82 427 6 667 34s458-27 773 20v26H0Z" fill="#f8f9ff"/></svg>
+    </section>
+
+    <section class="en-careers-benefits en-container" aria-labelledby="benefits-title">
+      <header class="en-section-head"><p class="en-eyebrow">Why join us</p><h2 id="benefits-title">Work that means something.</h2></header>
+      <div class="en-careers-benefits__grid">
+        <article class="en-careers-benefit"><svg class="en-icon" aria-hidden="true"><use href="redesign/assets/icons.svg#cap-solid"></use></svg><h3>Real impact</h3><p>Your work directly widens access to education for students who need it most.</p></article>
+        <article class="en-careers-benefit"><svg class="en-icon" aria-hidden="true"><use href="redesign/assets/icons.svg#chart"></use></svg><h3>Growth &amp; ownership</h3><p>Small team, big responsibility — own your work and grow fast.</p></article>
+        <article class="en-careers-benefit"><svg class="en-icon" aria-hidden="true"><use href="redesign/assets/icons.svg#calendar"></use></svg><h3>Flexible &amp; remote</h3><p>Remote-friendly, outcome-focused, and built around real life.</p></article>
       </div>
     </section>
 
-    <section class="sp-section">
-      <div class="container">
-        <header class="sec-head center-text">
-          <span class="eyebrow reveal">Why join us</span>
-          <h2 class="sec-title reveal">Work that means something.</h2>
-        </header>
-        <div class="sp-grid">
-          <article class="card reveal">
-            <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m16.2 7.8-2.9 6.4-6.4 2.9 2.9-6.4 6.4-2.9Z"/><circle cx="12" cy="12" r="9"/></svg></div>
-            <h3>Real impact</h3>
-            <p>Your work directly widens access to education for students who need it most.</p>
-          </article>
-          <article class="card reveal">
-            <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3 8 4-16 3 8h4"/></svg></div>
-            <h3>Growth &amp; ownership</h3>
-            <p>Small team, big responsibility — own your work and grow fast.</p>
-          </article>
-          <article class="card reveal">
-            <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18v12H3z"/><path d="M8 7V5h8v2"/><path d="M3 13h18"/></svg></div>
-            <h3>Flexible &amp; remote</h3>
-            <p>Remote-friendly, outcome-focused, and built around real life.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="sp-section">
-      <div class="container cta__inner">
-        <span class="eyebrow reveal">Open roles</span>
-        <h2 class="cta__title reveal" style="margin-top: 16px;">No open roles <span class="grad">right now.</span></h2>
-        <p class="cta__sub reveal">We're not actively hiring at the moment — but we're always glad to meet people who care about education. Send us your details and we'll reach out when something opens up.</p>
-        <div class="cta__actions reveal">
-          <a href="contact.html" class="btn btn--amber btn--lg">Introduce yourself</a>
-        </div>
-      </div>
+    <section class="en-careers-roles" id="open-roles" aria-labelledby="roles-title" tabindex="-1">
+      <div class="en-careers-roles__visual"><div class="en-careers-roles__halo" aria-hidden="true"></div><img class="en-careers-roles__book en-float en-float--slow" src="redesign/assets/flying-book.webp" width="1120" height="573" alt="" loading="lazy"></div>
+      <div class="en-careers-roles__copy"><p class="en-careers-roles__status"><span aria-hidden="true"></span>Open roles</p><h2 id="roles-title">No open roles<br><span>right now.</span></h2><p>We're not actively hiring at the moment — but we're always glad to meet people who care about education. Send us your details and we'll reach out when something opens up.</p><div class="en-careers-actions"><a class="en-button" href="contact.html">Introduce yourself <svg aria-hidden="true"><use href="redesign/assets/icons.svg#arrow"></use></svg></a><a class="en-button en-button--ghost" href="about.html">Get to know us</a></div></div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="container footer__inner">
-      <div class="footer__brand">
-        <a class="nav__brand" href="index.html"><span class="nav__mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 8l10 5 10-5-10-5Z"/><path d="M6 10.5V16c0 1.1 2.7 3 6 3s6-1.9 6-3v-5.5"/><path d="M22 8v6"/></svg></span><span class="nav__name">EduNova</span></a>
-        <p>Affordable, structured, mentor-led learning for every student.</p>
-        <p class="footer__tag">Learn today, give back tomorrow.</p>
-      </div>
-      <div class="footer__cols">
-        <div><h5>Platform</h5><a href="index.html#features">Features</a><a href="index.html#experience">Learning paths</a><a href="index.html#stats">Impact</a><a href="index.html#download">Pricing</a></div>
-        <div><h5>Company</h5><a href="about.html">About</a><a href="mission.html">Mission</a><a href="careers.html">Careers</a><a href="contact.html">Contact</a></div>
-        <div><h5>Resources</h5><a href="help.html">Help center</a><a href="faculty.html">Faculty</a><a href="parents.html">For parents</a></div>
-        <div><h5>Legal</h5><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="refunds.html">Refunds</a></div>
-      </div>
+  <footer class="en-footer" id="footer">
+    <div class="en-container en-footer__inner">
+      <div class="en-footer__brand"><a class="en-brand" href="index.html#home" aria-label="EduNova home"><img class="en-brand__logo" src="redesign/assets/edunova-logo.webp" width="1126" height="319" alt="EduNova"></a><p>Affordable, structured, mentor-led learning for every student.</p><p class="en-footer__tagline">Learn today, give back tomorrow.</p></div>
+      <nav aria-labelledby="footer-platform"><h2 id="footer-platform">Platform</h2><a href="index.html#features">Features</a><a href="index.html#experience">Learning</a><a href="index.html#download">Pricing</a></nav>
+      <nav aria-labelledby="footer-company"><h2 id="footer-company">Company</h2><a href="about.html">About Us</a><a href="careers.html" aria-current="page">Careers</a><a href="mission.html">Mission</a><a href="contact.html">Contact Us</a></nav>
     </div>
-    <div class="container footer__bottom">
-      <span>© 2026 EduNova. Learning that grows with you.</span>
-      <span>Made for students, everywhere.</span>
-    </div>
+    <div class="en-footer__bottom"><p>© 2026 EduNova. Learning that grows with you.</p><svg viewBox="0 0 1440 150" preserveAspectRatio="none" aria-hidden="true"><path d="M0 17c90-12 107 86 192 66S306 35 408 67s163 48 260 7 185-40 276 4 187 54 274 0 132-49 222-25v97H0Z" fill="#c3e3ff"/><path d="M0 81c163 64 204-41 353 2s206 51 333 12 218-31 351 13 247 32 403-4v46H0Z" fill="#b3d8fd" fill-opacity=".55"/></svg></div>
   </footer>
-
-  <script src="subpage.js?v=1"></script>
 </body>
 </html>

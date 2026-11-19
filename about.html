@@ -1,126 +1,109 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="About EduNova — affordable, structured, mentor-led learning built for the whole student journey." />
-  <title>About — EduNova</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=22" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="About EduNova — affordable, structured, mentor-led learning built for the whole student journey.">
+  <meta name="theme-color" content="#0753d6">
+  <title>About Us — EduNova</title>
+  <link rel="icon" type="image/svg+xml" href="redesign/assets/favicon.svg?v=2">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="redesign/theme.css?v=2">
+  <link rel="stylesheet" href="redesign/landing.css?v=6">
+  <link rel="stylesheet" href="redesign/sections.css?v=3">
+  <link rel="stylesheet" href="redesign/brand.css?v=2">
+  <link rel="stylesheet" href="redesign/about.css?v=1">
+  <script src="redesign/landing.js?v=5" defer></script>
 </head>
-<body class="subpage">
-  <header class="nav" id="nav">
-    <a class="nav__brand" href="index.html" aria-label="EduNova home">
-      <span class="nav__mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 8l10 5 10-5-10-5Z"/><path d="M6 10.5V16c0 1.1 2.7 3 6 3s6-1.9 6-3v-5.5"/><path d="M22 8v6"/></svg></span>
-      <span class="nav__name">EduNova</span>
-    </a>
-    <nav class="nav__links" aria-label="Primary">
-      <a href="index.html">Home</a>
-      <a href="about.html" class="is-active" aria-current="page">About</a>
-      <a href="mission.html">Mission</a>
-      <a href="careers.html">Careers</a>
-      <a href="contact.html">Contact</a>
+<body class="en-site en-about-page">
+  <a class="en-skip" href="#main">Skip to content</a>
+  <header class="en-nav" id="nav" data-nav>
+    <a class="en-brand" href="index.html#home" aria-label="EduNova home"><img class="en-brand__logo" src="redesign/assets/edunova-logo.webp" width="1126" height="319" alt="EduNova"></a>
+    <nav class="en-nav__links" aria-label="Primary navigation">
+      <a href="index.html#features">Features</a>
+      <a href="index.html#experience">Learning</a>
+      <a href="index.html#why">Why EduNova</a>
+      <a href="index.html#stats">Impact</a>
+      <a href="index.html#download">Pricing</a>
     </nav>
-    <a href="contact.html" class="btn btn--primary nav__cta">Get in touch</a>
-    <button class="nav__burger" id="burger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <div class="en-nav__actions">
+      <a class="en-button en-nav__cta" href="index.html#download">Start Free</a>
+      <button class="en-nav__toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="en-menu" data-menu-toggle hidden><span></span><span></span><span></span></button>
+    </div>
+    <div class="en-nav__menu" id="en-menu" hidden>
+      <nav class="en-menu__primary" aria-label="More navigation">
+        <a href="index.html#features">Features <span aria-hidden="true">→</span></a>
+        <a href="index.html#experience">Learning <span aria-hidden="true">→</span></a>
+        <a href="index.html#why">Why EduNova <span aria-hidden="true">→</span></a>
+        <a href="index.html#stats">Our impact <span aria-hidden="true">→</span></a>
+        <a href="index.html#download">Pricing &amp; downloads <span aria-hidden="true">→</span></a>
+      </nav>
+      <nav class="en-menu__secondary" aria-label="Company navigation"><a href="about.html" aria-current="page">About us</a><a href="contact.html">Contact us</a></nav>
+    </div>
   </header>
 
-  <main class="sp-main">
-    <section class="sp-hero">
-      <div class="container">
-        <span class="eyebrow reveal">About EduNova</span>
-        <h1 class="reveal">Learning that grows<br/><span class="grad">with you.</span></h1>
-        <p class="reveal">EduNova blends the affordability of online learning with the structure and mentorship of a great institution — built for the complete student journey, not just content delivery.</p>
+  <main id="main" tabindex="-1">
+    <section class="en-about-hero" aria-labelledby="about-title">
+      <div class="en-container en-about-hero__inner">
+        <div class="en-about-hero__copy">
+          <nav class="en-about-breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">About Us</span></nav>
+          <p class="en-about-hero__eyebrow">About EduNova</p>
+          <h1 id="about-title">Learning that grows<br><span>with you.</span></h1>
+          <p class="en-about-hero__description">EduNova blends the affordability of online learning with the structure and mentorship of a great institution — built for the complete student journey, not just content delivery.</p>
+          <div class="en-about-actions"><a class="en-button" href="#story">Our story <svg aria-hidden="true"><use href="redesign/assets/icons.svg#arrow"></use></svg></a><a class="en-button en-button--ghost" href="#approach">Explore our approach</a></div>
+        </div>
+        <div class="en-about-hero__visual">
+          <div class="en-about-hero__halo" aria-hidden="true"></div>
+          <img class="en-about-hero__students en-float" src="redesign/assets/students-together.webp" width="960" height="640" alt="EduNova’s two student mascots, one with a backpack and one holding a tablet." fetchpriority="high">
+          <div class="en-about-hero__note"><svg class="en-icon" aria-hidden="true"><use href="redesign/assets/icons.svg#shield"></use></svg><span>Built for the<br><strong>whole student.</strong></span></div>
+        </div>
+      </div>
+      <svg class="en-about-hero__wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 27C200 82 427 6 667 34s458-27 773 20v26H0Z" fill="#f8f9ff"/></svg>
+    </section>
+
+    <section class="en-about-story en-container" id="story" aria-labelledby="story-title" tabindex="-1">
+      <div class="en-about-story__heading"><p class="en-eyebrow">Our story · Est. 2026</p><h2 class="en-heading" id="story-title">Potential should never depend on family finances.</h2><div class="en-about-north-star"><svg class="en-icon" aria-hidden="true"><use href="redesign/assets/icons.svg#cap-solid"></use></svg><div><span>Our north star</span><p>Learn today,<br>give back tomorrow.</p></div></div></div>
+      <div class="en-about-story__copy"><p>We started EduNova in <strong>2026</strong> with a simple belief: a student’s potential should never be limited by their family’s finances. Quality coaching, structure, and mentorship had become luxuries — locked behind price tags most families couldn’t afford.</p><p>So we built a platform that brings it all together. <strong>Structured chapter-wise lessons, clear notes, progress analytics, accountability, rewards, and real mentorship</strong> — at prices students from every background can reach.</p><p>Our north star is the same today: <strong>learn today, give back tomorrow.</strong></p></div>
+    </section>
+
+    <section class="en-about-approach en-container" id="approach" aria-labelledby="approach-title" tabindex="-1">
+      <header class="en-section-head"><p class="en-eyebrow">What we do</p><h2 id="approach-title">A complete learning system.</h2></header>
+      <div class="en-about-approach__grid">
+        <article class="en-about-offer"><svg class="en-icon" aria-hidden="true"><use href="redesign/assets/icons.svg#tag"></use></svg><h3>Affordable access</h3><p>Quality education priced for every budget, with packages you can pick subject by subject.</p></article>
+        <article class="en-about-offer"><svg class="en-icon" aria-hidden="true"><use href="redesign/assets/icons.svg#book"></use></svg><h3>Structured pathways</h3><p>Chapter-wise lessons, notes, and tests that build knowledge step by step.</p></article>
+        <article class="en-about-offer"><svg class="en-icon" aria-hidden="true"><use href="redesign/assets/icons.svg#people"></use></svg><h3>Mentor-led growth</h3><p>Continuous mentorship and career guidance that builds confidence and direction.</p></article>
       </div>
     </section>
 
-    <section class="sp-section">
-      <div class="container">
-        <div class="prose reveal">
-          <p>We started EduNova in <strong>2026</strong> with a simple belief: a student's potential should never be limited by their family's finances. Quality coaching, structure, and mentorship had become luxuries — locked behind price tags most families couldn't afford.</p>
-          <p>So we built a platform that brings it all together. <strong>Structured chapter-wise lessons, clear notes, progress analytics, accountability, rewards, and real mentorship</strong> — at prices students from every background can reach.</p>
-          <p>Our north star is the same today: <strong>learn today, give back tomorrow.</strong></p>
+    <section class="en-about-values" aria-labelledby="values-title">
+      <div class="en-container"><header class="en-section-head"><p class="en-eyebrow">What we value</p><h2 id="values-title">The principles behind EduNova.</h2></header>
+        <div class="en-about-values__grid">
+          <article class="en-about-value"><svg class="en-icon" aria-hidden="true"><use href="redesign/assets/icons.svg#tag"></use></svg><span class="en-about-value__number" aria-hidden="true">01</span><h3>Affordability first</h3><p>Cost should never decide who gets to learn well.</p></article>
+          <article class="en-about-value"><svg class="en-icon" aria-hidden="true"><use href="redesign/assets/icons.svg#chart"></use></svg><span class="en-about-value__number" aria-hidden="true">02</span><h3>Structure &amp; discipline</h3><p>Clear pathways and accountability keep students consistent.</p></article>
+          <article class="en-about-value"><svg class="en-icon" aria-hidden="true"><use href="redesign/assets/icons.svg#gift"></use></svg><span class="en-about-value__number" aria-hidden="true">03</span><h3>Motivation built-in</h3><p>Reward-based learning makes progress feel worth it.</p></article>
+          <article class="en-about-value"><svg class="en-icon" aria-hidden="true"><use href="redesign/assets/icons.svg#shield"></use></svg><span class="en-about-value__number" aria-hidden="true">04</span><h3>Whole-student focus</h3><p>Academic excellence and personal growth, together.</p></article>
+          <article class="en-about-value"><svg class="en-icon" aria-hidden="true"><use href="redesign/assets/icons.svg#mentor"></use></svg><span class="en-about-value__number" aria-hidden="true">05</span><h3>Mentorship matters</h3><p>Guidance beyond the textbook, for life beyond exams.</p></article>
+          <article class="en-about-value"><svg class="en-icon" aria-hidden="true"><use href="redesign/assets/icons.svg#community"></use></svg><span class="en-about-value__number" aria-hidden="true">06</span><h3>Socially responsible</h3><p>A community-driven mission to widen access to education.</p></article>
         </div>
+        <a class="en-about-mission-link" href="mission.html">Read our mission <svg aria-hidden="true"><use href="redesign/assets/icons.svg#arrow"></use></svg></a>
       </div>
     </section>
 
-    <section class="sp-section">
-      <div class="container">
-        <header class="sec-head center-text">
-          <span class="eyebrow reveal">What we do</span>
-          <h2 class="sec-title reveal">A complete learning system.</h2>
-        </header>
-        <div class="sp-grid">
-          <article class="card reveal">
-            <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7l10-4 10 4-10 4L2 7Z"/><path d="M7 12v4c0 1 2.2 2 5 2s5-1 5-2v-4"/></svg></div>
-            <h3>Affordable access</h3>
-            <p>Quality education priced for every budget, with packages you can pick subject by subject.</p>
-          </article>
-          <article class="card reveal">
-            <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h13"/><path d="M3 12h9"/><path d="M3 18h13"/><circle cx="19" cy="6" r="2"/><circle cx="16" cy="12" r="2"/><circle cx="19" cy="18" r="2"/></svg></div>
-            <h3>Structured pathways</h3>
-            <p>Chapter-wise lessons, notes, and tests that build knowledge step by step.</p>
-          </article>
-          <article class="card reveal">
-            <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M5 21c0-3.9 3.1-7 7-7s7 3.1 7 7"/></svg></div>
-            <h3>Mentor-led growth</h3>
-            <p>Continuous mentorship and career guidance that builds confidence and direction.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="sp-section">
-      <div class="container">
-        <header class="sec-head center-text">
-          <span class="eyebrow reveal">What we value</span>
-          <h2 class="sec-title reveal">The principles behind EduNova.</h2>
-        </header>
-        <div class="sp-grid">
-          <article class="card reveal"><h3>Affordability first</h3><p>Cost should never decide who gets to learn well.</p></article>
-          <article class="card reveal"><h3>Structure &amp; discipline</h3><p>Clear pathways and accountability keep students consistent.</p></article>
-          <article class="card reveal"><h3>Motivation built-in</h3><p>Reward-based learning makes progress feel worth it.</p></article>
-          <article class="card reveal"><h3>Whole-student focus</h3><p>Academic excellence and personal growth, together.</p></article>
-          <article class="card reveal"><h3>Mentorship matters</h3><p>Guidance beyond the textbook, for life beyond exams.</p></article>
-          <article class="card reveal"><h3>Socially responsible</h3><p>A community-driven mission to widen access to education.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="sp-section">
-      <div class="container cta__inner">
-        <h2 class="cta__title reveal">Ready to learn the <span class="grad">smarter way?</span></h2>
-        <p class="cta__sub reveal">Affordable packages, real mentorship, and rewards for your effort.</p>
-        <div class="cta__actions reveal">
-          <a href="https://apps.apple.com/in/app/edu-nova-edu/id6779919602" target="_blank" rel="noopener" class="btn btn--amber btn--lg">Get started free</a>
-          <a href="contact.html" class="btn btn--ghost btn--lg">Talk to us</a>
-        </div>
-      </div>
+    <section class="en-about-cta" aria-labelledby="about-cta-title">
+      <img class="en-about-cta__book en-float en-float--slow" src="redesign/assets/flying-book.webp" width="1120" height="573" alt="" loading="lazy">
+      <div class="en-about-cta__copy"><h2 id="about-cta-title">Ready to learn the<br><span>smarter way?</span></h2><p>Affordable packages, real mentorship, and rewards for your effort.</p><div class="en-about-actions"><a class="en-button" href="index.html#download">Get started free <svg aria-hidden="true"><use href="redesign/assets/icons.svg#arrow"></use></svg></a><a class="en-button en-button--ghost" href="contact.html">Talk to us</a></div></div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="container footer__inner">
-      <div class="footer__brand">
-        <a class="nav__brand" href="index.html"><span class="nav__mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 8l10 5 10-5-10-5Z"/><path d="M6 10.5V16c0 1.1 2.7 3 6 3s6-1.9 6-3v-5.5"/><path d="M22 8v6"/></svg></span><span class="nav__name">EduNova</span></a>
-        <p>Affordable, structured, mentor-led learning for every student.</p>
-        <p class="footer__tag">Learn today, give back tomorrow.</p>
-      </div>
-      <div class="footer__cols">
-        <div><h5>Platform</h5><a href="index.html#features">Features</a><a href="index.html#experience">Learning paths</a><a href="index.html#stats">Impact</a><a href="index.html#download">Pricing</a></div>
-        <div><h5>Company</h5><a href="about.html">About</a><a href="mission.html">Mission</a><a href="careers.html">Careers</a><a href="contact.html">Contact</a></div>
-        <div><h5>Resources</h5><a href="help.html">Help center</a><a href="faculty.html">Faculty</a><a href="parents.html">For parents</a></div>
-        <div><h5>Legal</h5><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="refunds.html">Refunds</a></div>
-      </div>
+  <footer class="en-footer" id="footer">
+    <div class="en-container en-footer__inner">
+      <div class="en-footer__brand"><a class="en-brand" href="index.html#home" aria-label="EduNova home"><img class="en-brand__logo" src="redesign/assets/edunova-logo.webp" width="1126" height="319" alt="EduNova"></a><p>Affordable, structured, mentor-led learning for every student.</p><p class="en-footer__tagline">Learn today, give back tomorrow.</p></div>
+      <nav aria-labelledby="footer-platform"><h2 id="footer-platform">Platform</h2><a href="index.html#features">Features</a><a href="index.html#experience">Learning</a><a href="index.html#download">Pricing</a></nav>
+      <nav aria-labelledby="footer-company"><h2 id="footer-company">Company</h2><a href="about.html" aria-current="page">About Us</a><a href="careers.html">Careers</a><a href="mission.html">Mission</a><a href="contact.html">Contact Us</a></nav>
     </div>
-    <div class="container footer__bottom">
-      <span>© 2026 EduNova. Learning that grows with you.</span>
-      <span>Made for students, everywhere.</span>
-    </div>
+    <div class="en-footer__bottom"><p>© 2026 EduNova. Learning that grows with you.</p><svg viewBox="0 0 1440 150" preserveAspectRatio="none" aria-hidden="true"><path d="M0 17c90-12 107 86 192 66S306 35 408 67s163 48 260 7 185-40 276 4 187 54 274 0 132-49 222-25v97H0Z" fill="#c3e3ff"/><path d="M0 81c163 64 204-41 353 2s206 51 333 12 218-31 351 13 247 32 403-4v46H0Z" fill="#b3d8fd" fill-opacity=".55"/></svg></div>
   </footer>
-
-  <script src="subpage.js?v=1"></script>
 </body>
 </html>

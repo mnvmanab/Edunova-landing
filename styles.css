@@ -548,7 +548,7 @@ ul, ol { list-style: none; }
 .footer__inner { display: grid; grid-template-columns: 1.4fr 2.6fr; gap: 50px; padding-bottom: 40px; border-bottom: 1px solid var(--border-soft); }
 .footer__brand p { color: var(--fg-muted); margin-top: 16px; max-width: 34ch; font-size: .95rem; }
 .footer__tag { color: var(--amber) !important; font-family: var(--font-head); font-weight: 600; }
-.footer__cols { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.footer__cols { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
 .footer__cols h5 { font-family: var(--font-head); font-weight: 600; font-size: .82rem; letter-spacing: .12em; text-transform: uppercase; color: var(--fg); margin-bottom: 14px; }
 .footer__cols a { display: block; color: var(--fg-muted); font-size: .92rem; padding: 5px 0; transition: color .2s; }
 .footer__cols a:hover { color: var(--blue-bright); }

@@ -1,0 +1,42 @@
+[
+  {
+    "key": "hero-book",
+    "prompt": "Use case: stylized-concept. Asset type: isolated transparent PNG illustration for the EduNova landing page. Input image: the attached screenshot is a STYLE AND SUBJECT REFERENCE ONLY, never reproduce the whole website. Match its polished friendly 3D educational illustration aesthetic: glossy saturated royal blue and cyan, cream paper, lavender shadows, warm yellow accents, soft studio lighting, rounded edges. Output ONLY the requested isolated subject on a genuinely transparent background, no page layout, no website UI, no watermark. Leave a small transparent margin so nothing is cropped. Subject: one thick closed royal blue hardcover book, as in the TOP RIGHT of the reference screenshot, floating, front cover facing camera at a three-quarter angle, top edge slopes upward to the right, spine on left and visible cream page block along bottom. Cover has two bold sweeping cyan diagonal ribbons across lower third. Centered white graduation-cap emblem above the exact white word \"EduNova\". A thin luminous white-cyan elliptical orbital ring passes behind and in front of the book. Three little golden accent strokes near upper right. Book fills frame. No other text. Square composition.",
+    "source": "/Users/manabjyotigogoi/.codex/generated_images/01a1ed42-993d-7200-abc2-4165ba4e0d2f/exec-4b06483e-41c3-4541-a1bd-5f6109394d87.png",
+    "file": "assets/hero-book.png",
+    "generator": "built-in image_gen",
+    "reference": "/Users/manabjyotigogoi/Desktop/EduNova_ Learn, Grow, Give Back.png"
+  },
+  {
+    "key": "flying-book",
+    "prompt": "Use case: stylized-concept. Asset type: isolated transparent PNG illustration for the EduNova landing page. Input image: the attached screenshot is a STYLE AND SUBJECT REFERENCE ONLY, never reproduce the whole website. Match its polished friendly 3D educational illustration aesthetic: glossy saturated royal blue and cyan, cream paper, lavender shadows, warm yellow accents, soft studio lighting, rounded edges. Output ONLY the requested isolated subject on a genuinely transparent background, no page layout, no website UI, no watermark. Leave a small transparent margin so nothing is cropped. Subject: one magical flying OPEN blue hardcover book, matching the SECOND illustration at the upper right below the hero in the reference. Wide landscape composition, cream pages fanning upward, gently curved spread viewed from slightly above, blue hard cover visible underneath, right side lifted, pale lavender page shadows. A delicate luminous cyan elliptical swoosh surrounds the book, tiny sparse cyan sparkles. No text, no characters, no letters or symbols on the pages. Fully isolated transparent background.",
+    "source": "/Users/manabjyotigogoi/.codex/generated_images/01a1ed42-993d-7200-abc2-4165ba4e0d2f/exec-b5253fb5-3ce3-473c-83db-d01dfce5f68a.png",
+    "file": "assets/flying-book.png",
+    "generator": "built-in image_gen",
+    "reference": "/Users/manabjyotigogoi/Desktop/EduNova_ Learn, Grow, Give Back.png"
+  },
+  {
+    "key": "open-book",
+    "prompt": "Use case: stylized-concept. Asset type: isolated transparent PNG illustration for the EduNova landing page. Input image: the attached screenshot is a STYLE AND SUBJECT REFERENCE ONLY, never reproduce the whole website. Match its polished friendly 3D educational illustration aesthetic: glossy saturated royal blue and cyan, cream paper, lavender shadows, warm yellow accents, soft studio lighting, rounded edges. Output ONLY the requested isolated subject on a genuinely transparent background, no page layout, no website UI, no watermark. Leave a small transparent margin so nothing is cropped. Subject: a LARGE WIDE OPEN royal blue hardcover book, like the central two-page information spread in the reference. Camera almost straight overhead with a small front perspective so the thick blue cover and layered cream page edges show at bottom. Two spacious completely BLANK pale ivory-white pages, subtle lavender shading near the center binding and edges, symmetrical left and right halves, nearly rectangular with softly curving upper edges. Thick glossy royal blue cover extends around page edges. Width to height approximately 2.1:1. No writing, icons, characters, graphics, orbital rings or accessories. The blank pages will receive real HTML text later.",
+    "source": "/Users/manabjyotigogoi/.codex/generated_images/01a1ed42-993d-7200-abc2-4165ba4e0d2f/exec-e82fbb44-4128-412a-bf68-f841db34d1a1.png",
+    "file": "assets/open-book.png",
+    "generator": "built-in image_gen",
+    "reference": "/Users/manabjyotigogoi/Desktop/EduNova_ Learn, Grow, Give Back.png"
+  },
+  {
+    "key": "student-learning",
+    "prompt": "Use case: stylized-concept. Asset type: isolated transparent PNG illustration for the EduNova landing page. Input image: the attached screenshot is a STYLE AND SUBJECT REFERENCE ONLY, never reproduce the whole website. Match its polished friendly 3D educational illustration aesthetic: glossy saturated royal blue and cyan, cream paper, lavender shadows, warm yellow accents, soft studio lighting, rounded edges. Output ONLY the requested isolated subject on a genuinely transparent background, no page layout, no website UI, no watermark. Leave a small transparent margin so nothing is cropped. Subject: one cheerful stylized teenage South Asian boy with dark swooping hair, large expressive brown eyes, warm medium skin, wearing a bright yellow hoodie and white-and-blue over-ear headphones, seated studying behind an open blue-purple laptop. Match the small character on the left-hand open book page of the reference. He looks at the laptop, hands naturally typing, friendly focused expression. Half-body illustration, fully visible head and laptop, slight three-quarter view. Simple small white graduation cap emblem on laptop lid, no writing. No desk plane, no ground background, isolated transparent.",
+    "source": "/Users/manabjyotigogoi/.codex/generated_images/01a1ed42-993d-7200-abc2-4165ba4e0d2f/exec-665907f1-0c3c-4cb5-b49b-9f680c361cc8.png",
+    "file": "assets/student-learning.png",
+    "generator": "built-in image_gen",
+    "reference": "/Users/manabjyotigogoi/Desktop/EduNova_ Learn, Grow, Give Back.png"
+  },
+  {
+    "key": "students-together",
+    "prompt": "Use case: stylized-concept. Asset type: isolated transparent PNG illustration for the EduNova landing page. Input image: the attached screenshot is a STYLE AND SUBJECT REFERENCE ONLY, never reproduce the whole website. Match its polished friendly 3D educational illustration aesthetic: glossy saturated royal blue and cyan, cream paper, lavender shadows, warm yellow accents, soft studio lighting, rounded edges. Output ONLY the requested isolated subject on a genuinely transparent background, no page layout, no website UI, no watermark. Leave a small transparent margin so nothing is cropped. Subject: the TWO student mascots in the bottom blue call-to-action banner of the reference, isolated together as one composition. Cheerful stylized South Asian teenage boy at left, dark quiff hair, large expressive brown eyes, warm medium skin, open blue shirt over white T-shirt, tan backpack straps, right hand raised in a small celebratory fist. Beside him at right a cheerful teenage South Asian girl with long dark brown hair, warm medium skin, yellow top, holding a light blue tablet close to her chest. Rounded friendly high-quality 3D animated-film style as in reference. Both face viewer, waist-up framing with natural straight cutoff at hips. No extra people, no text, no scenery, no banner, no confetti. Transparent background.",
+    "source": "/Users/manabjyotigogoi/.codex/generated_images/01a1ed42-993d-7200-abc2-4165ba4e0d2f/exec-8fd9dd98-7866-4c3a-8d73-d7b013d4c462.png",
+    "file": "assets/students-together.png",
+    "generator": "built-in image_gen",
+    "reference": "/Users/manabjyotigogoi/Desktop/EduNova_ Learn, Grow, Give Back.png"
+  }
+]

@@ -1,0 +1,30 @@
+/* The supplied Edu Nova wordmark, preserved as a lossless transparent asset. */
+.en-brand__logo { display: block; width: 170px; height: auto; }
+.en-nav .en-brand__logo { width: 160px; }
+.en-footer__brand .en-brand__logo { width: 220px; }
+.nav__brand .brand-logo { display: block; width: 160px; height: auto; }
+.footer__brand .brand-logo { width: 210px; }
+body.subpage .brand-logo { filter: brightness(0) invert(1); }
+body.subpage .nav, body.subpage .nav.is-scrolled { background: #e9efff; border-bottom-color: #dde6ff; }
+body.subpage .nav .brand-logo { filter: none; }
+body.subpage .nav__links a { color: #101b76; }
+body.subpage .nav__links a:hover, body.subpage .nav__links a.is-active { color: #0864f7; background: #dce6ff; }
+body.subpage .nav__links.is-open { background: #e9efff; border-bottom-color: #dde6ff; }
+body.subpage .nav__burger span { background: #101b76; }
+.en-book3d-logo { display: block; width: 80%; height: auto; filter: brightness(0) invert(1); }
+.en-book3d-front .en-book3d-logo { position: relative; z-index: 1; margin-top: -72px; }
+.en-book3d-back .en-book3d-logo { width: 74%; }
+
+/* The non-animated hero also uses the supplied logo, rather than the old
+   branding baked into the original generated book illustration. */
+.en-brand-book { position: relative; aspect-ratio: 1; }
+.en-brand-book__orbit { position: absolute; inset: 37% 0 auto; height: 32%; border: 2px solid #e4fcff; border-radius: 50%; transform: rotate(-16deg); box-shadow: 0 0 12px #9df3ff, inset 0 0 9px #8bebff; }
+.en-brand-book__cover { position: absolute; inset: 9% 18% 17%; transform: perspective(1100px) rotateX(12deg) rotateY(-24deg) rotateZ(-13deg); transform-style: preserve-3d; }
+.en-brand-book__cover::before { content: ''; position: absolute; inset: 5px 2px -13px; border: 4px solid #0648cd; border-radius: 13px 18px 18px 13px; transform: translateZ(-16px); background: repeating-linear-gradient(0deg, #fff4e3 0 2px, #d6d1e6 2px 3px); }
+.en-brand-book__face { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; overflow: hidden; border: 2px solid #79bfff; border-radius: 12px 19px 19px 12px; background: radial-gradient(ellipse at 25% 0, #2b95ff, transparent 65%), linear-gradient(140deg, #0864f7, #0241cb 70%, #062e9c); box-shadow: inset 8px 0 13px #03258461, inset -2px -2px 6px #85caff70; }
+.en-brand-book__face::after { content: ''; position: absolute; top: 0; bottom: 0; left: 13px; width: 2px; background: #0952bd; box-shadow: 3px 0 3px #a6e1ff70; }
+.en-brand-book__face > img { position: relative; z-index: 1; width: 82%; height: auto; margin-top: -15%; filter: brightness(0) invert(1); }
+@media (max-width: 1100px) { .en-nav .en-brand__logo { width: 144px; } }
+@media (max-width: 700px) { .en-nav .en-brand__logo { width: 132px; } }
+@media (max-width: 560px) { .nav__brand .brand-logo { width: 132px; } .footer__brand .brand-logo { width: 190px; } }
+@media (max-width: 380px) { .en-nav .en-brand__logo { width: 116px; } }
